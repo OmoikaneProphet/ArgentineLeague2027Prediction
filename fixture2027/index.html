@@ -138,7 +138,7 @@ function estado(texto, pendiente = sucio) {
   $("#estado").textContent = texto;
 }
 
-function calcular(torneos) {
+function calcular(torneos, hasta = Infinity) {
   const tabla = {};
   const equipo = n => tabla[n] ??= { eq: n, pj: 0, g: 0, e: 0, p: 0, gf: 0, gc: 0, pts: 0 };
   const sumar = (t, favor, contra) => {
@@ -150,7 +150,7 @@ function calcular(torneos) {
   for (const torneo of torneos) FX[torneo].forEach((f, i) => f.partidos.forEach(partido => {
     const [local, visita] = partido.map(equipo);
     const goles = R[torneo][clave(i, partido)];
-    if (!goles || goles[0] === null || goles[1] === null) return;
+    if (i > hasta || !goles || goles[0] === null || goles[1] === null) return;
     sumar(local, goles[0], goles[1]);
     sumar(visita, goles[1], goles[0]);
   }));
@@ -168,9 +168,9 @@ function zona(puesto, total, anual) {
 
 function pintarTabla() {
   const anual = vista === "anual";
-  const filas = calcular(anual ? TORNEOS : [vista]);
+  const filas = calcular(anual ? TORNEOS : [vista], anual ? Infinity : ronda[vista]);
   const jugado = filas.some(f => f.pj);
-  $("#titulo").textContent = TITULOS[vista];
+  $("#titulo").textContent = anual ? TITULOS.anual : `${TITULOS[vista]} hasta la fecha ${ronda[vista] + 1}`;
   document.querySelectorAll("[data-tabla]").forEach(s => s.hidden = (s.dataset.tabla === "anual") !== anual);
   $("#filas").innerHTML = filas.map((f, i) => {
     const clase = jugado ? zona(i + 1, filas.length, anual) : "";
@@ -239,6 +239,8 @@ window.onbeforeunload = e => { if (sucio) e.preventDefault(); };
 
 fetch("/datos").then(r => r.json()).then(d => {
   FX = d.fixture; R = d.resultados;
+  for (const t of TORNEOS) ronda[t] = Math.max(0, FX[t].findLastIndex((f, i) =>
+    f.partidos.some(p => R[t][clave(i, p)]?.every(g => g !== null))));
   $("#guardar").disabled = $("#reiniciar").disabled = false;
   estado("");
   pintar();
