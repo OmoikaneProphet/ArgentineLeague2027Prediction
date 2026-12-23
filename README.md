@@ -36,7 +36,9 @@ PL Transformed: An axle from the carriage is broken.
 
 LunaΨ rolls: 4
 ```
-Means that Newells and Barracas Central reached a tie of 3-3. The 4 roll gets reduced to 3 due to zero-based numbering and the Fortune Outlook is Neutral (a tie). After getting the result, I added it into the visualizer. 
+Means that Newells and Barracas Central reached a tie of 3-3. The 4 roll gets reduced to 3 due to zero-based numbering and the Fortune Outlook is Neutral (a tie). After getting the result, I added it into the visualizer. In order for the visualizer to work you need to have the template markdown files on the same directory as the ```resultados.json```, ```index.html``` and ```servidor.py``` files. Run the visualizer by executing the Python file with ```python3 servidor.py```. 
+
+
 Keep in mind the visualizer is not an exact recreation of how the Argentine league works, things like team relegation are not 100% accurate, it works as a visual aid in order to see how each team performed on each date and to get some basic statistics going based on the original data.
 
 I also included I Ching results for each match, as it can provide extra context as to what will happen on each match. This information was not used for figuring out the results, it's something that can be used to look back into once the games happen. 
@@ -45,7 +47,7 @@ The I Ching command works by using a completely even method for divining the tri
 
 ## Checking The Predictions
 
-In order to verify the predictions, install ```sha256sum```, a program that calculates and verifies SHA-256 (256-bit) cryptographic checksums (it create a fingerprint unique to a file). Once installed, move the ```resultados.json``` and ```session_2026-12-22_001.html``` into the same folder as SHA256SUMS and run ```sha256sum -c SHA256SUMS --ignore-missing"```. You should get a message saying that the sums are the same, alongside an error due to the extra text I added. Another way is to run ```sha256sum FILENAMEHERE``` on either ```resultados.json``` or ```session_2026-12-22_001.html``` and seeing that the number spit out is the same one that is inside SHA256SUMS.
+In order to verify the predictions, install ```sha256sum```, a program that calculates and verifies SHA-256 (256-bit) cryptographic checksums (it create a fingerprint unique to a file). Once installed, move the ```resultados.json``` and ```session_2026-12-22_001.html``` into the same directory as SHA256SUMS and run ```sha256sum -c SHA256SUMS --ignore-missing"```. You should get a message saying that the sums are the same, alongside an error due to the extra text I added. Another way is to run ```sha256sum FILENAMEHERE``` on either ```resultados.json``` or ```session_2026-12-22_001.html``` and seeing that the number spit out is the same one that is inside SHA256SUMS.
 
 ## Dieharder Results
 ```text
