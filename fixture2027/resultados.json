@@ -1,0 +1,1806 @@
+{
+  "apertura": {
+    "Fecha 1: ARGENTINOS JRS. 🐞 c. G. Y ESGRIMA (MZA.) 🏁": [
+      0,
+      3
+    ],
+    "Fecha 1: RACING CLUB 🎓 c. GODOY CRUZ (MZA.) 🍇": [
+      2,
+      2
+    ],
+    "Fecha 1: RIVER PLATE 🐔 c. G. Y ESGRIMA L.P. 🐺": [
+      0,
+      3
+    ],
+    "Fecha 1: UNIÓN 🇦🇹 c. BELGRANO (CBA.) 🏴‍☠️": [
+      2,
+      2
+    ],
+    "Fecha 1: LANÚS 🇱🇻 c. SAN LORENZO DE A. 🐦‍⬛": [
+      2,
+      0
+    ],
+    "Fecha 1: N.O. BOYS 🇹🇹 c. BARRACAS CTRAL. 🇮🇩": [
+      3,
+      3
+    ],
+    "Fecha 1: CTRAL.CÓRDOBA (S.E.) 🚂 c. DEF. Y JUSTICIA 🦅": [
+      0,
+      3
+    ],
+    "Fecha 1: INDEPENDIENTE R.(M.) 🧙🏻 c. PLATENSE 🦑": [
+      0,
+      2
+    ],
+    "Fecha 1: DEP. MADRYN 🐋 c. INDEPENDIENTE 👹": [
+      0,
+      2
+    ],
+    "Fecha 1: ESTUDIANTES DE L.P. 🦁 c. BOCA JRS. 🇸🇪": [
+      0,
+      0
+    ],
+    "Fecha 1: TALLERES (CBA.) 🇫🇮 c. INSTITUTO A.C. CBA. 🇵🇱": [
+      0,
+      2
+    ],
+    "Fecha 1: HURACÁN 🎈 c. BANFIELD 🇳🇬": [
+      0,
+      1
+    ],
+    "Fecha 1: DEP. RIESTRA ⚡️ c. ROSARIO CTRAL. 🇺🇦": [
+      3,
+      0
+    ],
+    "Fecha 1: SARMIENTO 🇲🇴 c. AT. TUCUMÁN 🇬🇹": [
+      0,
+      3
+    ],
+    "Fecha 1: TIGRE 🐯 c. VÉLEZ SARSFIELD 🇮🇹": [
+      0,
+      1
+    ],
+    "Fecha 2: DEF. Y JUSTICIA 🦅 c. N.O. BOYS 🇹🇹": [
+      0,
+      1
+    ],
+    "Fecha 2: BARRACAS CTRAL. 🇮🇩 c. LANÚS 🇱🇻": [
+      0,
+      1
+    ],
+    "Fecha 2: SAN LORENZO DE A. 🐦‍⬛ c. UNIÓN 🇦🇹": [
+      0,
+      0
+    ],
+    "Fecha 2: BELGRANO (CBA.) 🏴‍☠️ c. RIVER PLATE 🐔": [
+      1,
+      0
+    ],
+    "Fecha 2: G. Y ESGRIMA L.P. 🐺 c. RACING CLUB 🎓": [
+      0,
+      3
+    ],
+    "Fecha 2: GODOY CRUZ (MZA.) 🍇 c. ARGENTINOS JRS. 🐞": [
+      1,
+      1
+    ],
+    "Fecha 2: G. Y ESGRIMA (MZA.) 🏁 c. TIGRE 🐯": [
+      2,
+      0
+    ],
+    "Fecha 2: ROSARIO CTRAL. 🇺🇦 c. SARMIENTO 🇲🇴": [
+      0,
+      3
+    ],
+    "Fecha 2: BANFIELD 🇳🇬 c. DEP. RIESTRA ⚡️": [
+      1,
+      0
+    ],
+    "Fecha 2: INSTITUTO A.C. CBA. 🇵🇱 c. HURACÁN 🎈": [
+      1,
+      0
+    ],
+    "Fecha 2: BOCA JRS. 🇸🇪 c. TALLERES (CBA.) 🇫🇮": [
+      0,
+      3
+    ],
+    "Fecha 2: INDEPENDIENTE 👹 c. ESTUDIANTES DE L.P. 🦁": [
+      0,
+      2
+    ],
+    "Fecha 2: PLATENSE 🦑 c. DEP. MADRYN 🐋": [
+      3,
+      3
+    ],
+    "Fecha 2: VÉLEZ SARSFIELD 🇮🇹 c. INDEPENDIENTE R.(M.) 🧙🏻": [
+      3,
+      0
+    ],
+    "Fecha 2: AT. TUCUMÁN 🇬🇹 c. CTRAL.CÓRDOBA (S.E.) 🚂": [
+      0,
+      3
+    ],
+    "Fecha 3: TIGRE 🐯 c. GODOY CRUZ (MZA.) 🍇": [
+      2,
+      0
+    ],
+    "Fecha 3: ARGENTINOS JRS. 🐞 c. G. Y ESGRIMA L.P. 🐺": [
+      3,
+      0
+    ],
+    "Fecha 3: RACING CLUB 🎓 c. BELGRANO (CBA.) 🏴‍☠️": [
+      0,
+      1
+    ],
+    "Fecha 3: BOCA JRS. 🇸🇪 c. SAN LORENZO DE A. 🐦‍⬛": [
+      0,
+      0
+    ],
+    "Fecha 3: UNIÓN 🇦🇹 c. BARRACAS CTRAL. 🇮🇩": [
+      0,
+      1
+    ],
+    "Fecha 3: LANÚS 🇱🇻 c. DEF. Y JUSTICIA 🦅": [
+      0,
+      1
+    ],
+    "Fecha 3: N.O. BOYS 🇹🇹 c. CTRAL.CÓRDOBA (S.E.) 🚂": [
+      0,
+      1
+    ],
+    "Fecha 3: DEP. MADRYN 🐋 c. VÉLEZ SARSFIELD 🇮🇹": [
+      2,
+      0
+    ],
+    "Fecha 3: ESTUDIANTES DE L.P. 🦁 c. PLATENSE 🦑": [
+      0,
+      3
+    ],
+    "Fecha 3: TALLERES (CBA.) 🇫🇮 c. INDEPENDIENTE 👹": [
+      0,
+      0
+    ],
+    "Fecha 3: HURACÁN 🎈 c. RIVER PLATE 🐔": [
+      0,
+      2
+    ],
+    "Fecha 3: DEP. RIESTRA ⚡️ c. INSTITUTO A.C. CBA. 🇵🇱": [
+      2,
+      2
+    ],
+    "Fecha 3: SARMIENTO 🇲🇴 c. BANFIELD 🇳🇬": [
+      2,
+      2
+    ],
+    "Fecha 3: ROSARIO CTRAL. 🇺🇦 c. AT. TUCUMÁN 🇬🇹": [
+      1,
+      1
+    ],
+    "Fecha 3: G. Y ESGRIMA (MZA.) 🏁 c. INDEPENDIENTE R.(M.) 🧙🏻": [
+      0,
+      2
+    ],
+    "Fecha 4: CTRAL.CÓRDOBA (S.E.) 🚂 c. LANÚS 🇱🇻": [
+      0,
+      2
+    ],
+    "Fecha 4: DEF. Y JUSTICIA 🦅 c. UNIÓN 🇦🇹": [
+      2,
+      0
+    ],
+    "Fecha 4: BARRACAS CTRAL. 🇮🇩 c. BOCA JRS. 🇸🇪": [
+      0,
+      1
+    ],
+    "Fecha 4: SAN LORENZO DE A. 🐦‍⬛ c. RACING CLUB 🎓": [
+      1,
+      0
+    ],
+    "Fecha 4: BELGRANO (CBA.) 🏴‍☠️ c. ARGENTINOS JRS. 🐞": [
+      1,
+      1
+    ],
+    "Fecha 4: G. Y ESGRIMA L.P. 🐺 c. TIGRE 🐯": [
+      1,
+      1
+    ],
+    "Fecha 4: GODOY CRUZ (MZA.) 🍇 c. G. Y ESGRIMA (MZA.) 🏁": [
+      3,
+      3
+    ],
+    "Fecha 4: BANFIELD 🇳🇬 c. AT. TUCUMÁN 🇬🇹": [
+      0,
+      1
+    ],
+    "Fecha 4: INSTITUTO A.C. CBA. 🇵🇱 c. SARMIENTO 🇲🇴": [
+      1,
+      0
+    ],
+    "Fecha 4: RIVER PLATE 🐔 c. DEP. RIESTRA ⚡️": [
+      1,
+      0
+    ],
+    "Fecha 4: INDEPENDIENTE 👹 c. HURACÁN 🎈": [
+      1,
+      1
+    ],
+    "Fecha 4: PLATENSE 🦑 c. TALLERES (CBA.) 🇫🇮": [
+      0,
+      2
+    ],
+    "Fecha 4: VÉLEZ SARSFIELD 🇮🇹 c. ESTUDIANTES DE L.P. 🦁": [
+      1,
+      1
+    ],
+    "Fecha 4: INDEPENDIENTE R.(M.) 🧙🏻 c. DEP. MADRYN 🐋": [
+      0,
+      1
+    ],
+    "Fecha 4: N.O. BOYS 🇹🇹 c. ROSARIO CTRAL. 🇺🇦": [
+      0,
+      3
+    ],
+    "Fecha 5: G. Y ESGRIMA (MZA.) 🏁 c. G. Y ESGRIMA L.P. 🐺": [
+      1,
+      1
+    ],
+    "Fecha 5: TIGRE 🐯 c. BELGRANO (CBA.) 🏴‍☠️": [
+      1,
+      1
+    ],
+    "Fecha 5: ARGENTINOS JRS. 🐞 c. SAN LORENZO DE A. 🐦‍⬛": [
+      0,
+      2
+    ],
+    "Fecha 5: RACING CLUB 🎓 c. BARRACAS CTRAL. 🇮🇩": [
+      0,
+      2
+    ],
+    "Fecha 5: RIVER PLATE 🐔 c. DEF. Y JUSTICIA 🦅": [
+      0,
+      3
+    ],
+    "Fecha 5: UNIÓN 🇦🇹 c. CTRAL.CÓRDOBA (S.E.) 🚂": [
+      0,
+      2
+    ],
+    "Fecha 5: LANÚS 🇱🇻 c. N.O. BOYS 🇹🇹": [
+      0,
+      0
+    ],
+    "Fecha 5: ESTUDIANTES DE L.P. 🦁 c. INDEPENDIENTE R.(M.) 🧙🏻": [
+      1,
+      1
+    ],
+    "Fecha 5: TALLERES (CBA.) 🇫🇮 c. VÉLEZ SARSFIELD 🇮🇹": [
+      0,
+      1
+    ],
+    "Fecha 5: HURACÁN 🎈 c. PLATENSE 🦑": [
+      2,
+      2
+    ],
+    "Fecha 5: DEP. RIESTRA ⚡️ c. INDEPENDIENTE 👹": [
+      2,
+      0
+    ],
+    "Fecha 5: SARMIENTO 🇲🇴 c. BOCA JRS. 🇸🇪": [
+      2,
+      2
+    ],
+    "Fecha 5: AT. TUCUMÁN 🇬🇹 c. INSTITUTO A.C. CBA. 🇵🇱": [
+      2,
+      2
+    ],
+    "Fecha 5: ROSARIO CTRAL. 🇺🇦 c. BANFIELD 🇳🇬": [
+      0,
+      0
+    ],
+    "Fecha 5: GODOY CRUZ (MZA.) 🍇 c. DEP. MADRYN 🐋": [
+      1,
+      0
+    ],
+    "Fecha 6: N.O. BOYS 🇹🇹 c. UNIÓN 🇦🇹": [
+      2,
+      0
+    ],
+    "Fecha 6: CTRAL.CÓRDOBA (S.E.) 🚂 c. RIVER PLATE 🐔": [
+      0,
+      1
+    ],
+    "Fecha 6: DEF. Y JUSTICIA 🦅 c. RACING CLUB 🎓": [
+      0,
+      0
+    ],
+    "Fecha 6: BARRACAS CTRAL. 🇮🇩 c. ARGENTINOS JRS. 🐞": [
+      1,
+      0
+    ],
+    "Fecha 6: SAN LORENZO DE A. 🐦‍⬛ c. TIGRE 🐯": [
+      2,
+      2
+    ],
+    "Fecha 6: BELGRANO (CBA.) 🏴‍☠️ c. G. Y ESGRIMA (MZA.) 🏁": [
+      3,
+      0
+    ],
+    "Fecha 6: G. Y ESGRIMA L.P. 🐺 c. GODOY CRUZ (MZA.) 🍇": [
+      0,
+      0
+    ],
+    "Fecha 6: INSTITUTO A.C. CBA. 🇵🇱 c. ROSARIO CTRAL. 🇺🇦": [
+      0,
+      1
+    ],
+    "Fecha 6: BOCA JRS. 🇸🇪 c. AT. TUCUMÁN 🇬🇹": [
+      1,
+      1
+    ],
+    "Fecha 6: INDEPENDIENTE 👹 c. SARMIENTO 🇲🇴": [
+      0,
+      3
+    ],
+    "Fecha 6: PLATENSE 🦑 c. DEP. RIESTRA ⚡️": [
+      0,
+      2
+    ],
+    "Fecha 6: VÉLEZ SARSFIELD 🇮🇹 c. HURACÁN 🎈": [
+      3,
+      3
+    ],
+    "Fecha 6: INDEPENDIENTE R.(M.) 🧙🏻 c. TALLERES (CBA.) 🇫🇮": [
+      1,
+      1
+    ],
+    "Fecha 6: DEP. MADRYN 🐋 c. ESTUDIANTES DE L.P. 🦁": [
+      2,
+      2
+    ],
+    "Fecha 6: LANÚS 🇱🇻 c. BANFIELD 🇳🇬": [
+      2,
+      2
+    ],
+    "Fecha 7: GODOY CRUZ (MZA.) 🍇 c. BELGRANO (CBA.) 🏴‍☠️": [
+      3,
+      0
+    ],
+    "Fecha 7: G. Y ESGRIMA (MZA.) 🏁 c. SAN LORENZO DE A. 🐦‍⬛": [
+      0,
+      1
+    ],
+    "Fecha 7: TIGRE 🐯 c. BARRACAS CTRAL. 🇮🇩": [
+      0,
+      1
+    ],
+    "Fecha 7: ARGENTINOS JRS. 🐞 c. DEF. Y JUSTICIA 🦅": [
+      3,
+      0
+    ],
+    "Fecha 7: RACING CLUB 🎓 c. CTRAL.CÓRDOBA (S.E.) 🚂": [
+      1,
+      0
+    ],
+    "Fecha 7: BOCA JRS. 🇸🇪 c. N.O. BOYS 🇹🇹": [
+      3,
+      0
+    ],
+    "Fecha 7: UNIÓN 🇦🇹 c. LANÚS 🇱🇻": [
+      2,
+      2
+    ],
+    "Fecha 7: TALLERES (CBA.) 🇫🇮 c. DEP. MADRYN 🐋": [
+      2,
+      0
+    ],
+    "Fecha 7: HURACÁN 🎈 c. INDEPENDIENTE R.(M.) 🧙🏻": [
+      0,
+      0
+    ],
+    "Fecha 7: DEP. RIESTRA ⚡️ c. VÉLEZ SARSFIELD 🇮🇹": [
+      0,
+      2
+    ],
+    "Fecha 7: SARMIENTO 🇲🇴 c. PLATENSE 🦑": [
+      2,
+      0
+    ],
+    "Fecha 7: AT. TUCUMÁN 🇬🇹 c. INDEPENDIENTE 👹": [
+      2,
+      2
+    ],
+    "Fecha 7: ROSARIO CTRAL. 🇺🇦 c. RIVER PLATE 🐔": [
+      0,
+      3
+    ],
+    "Fecha 7: BANFIELD 🇳🇬 c. INSTITUTO A.C. CBA. 🇵🇱": [
+      2,
+      0
+    ],
+    "Fecha 7: G. Y ESGRIMA L.P. 🐺 c. ESTUDIANTES DE L.P. 🦁": [
+      2,
+      0
+    ],
+    "Fecha 8: LANÚS 🇱🇻 c. BOCA JRS. 🇸🇪": [
+      2,
+      0
+    ],
+    "Fecha 8: N.O. BOYS 🇹🇹 c. RACING CLUB 🎓": [
+      3,
+      0
+    ],
+    "Fecha 8: CTRAL.CÓRDOBA (S.E.) 🚂 c. ARGENTINOS JRS. 🐞": [
+      0,
+      3
+    ],
+    "Fecha 8: DEF. Y JUSTICIA 🦅 c. TIGRE 🐯": [
+      2,
+      0
+    ],
+    "Fecha 8: BARRACAS CTRAL. 🇮🇩 c. G. Y ESGRIMA (MZA.) 🏁": [
+      1,
+      0
+    ],
+    "Fecha 8: SAN LORENZO DE A. 🐦‍⬛ c. GODOY CRUZ (MZA.) 🍇": [
+      2,
+      2
+    ],
+    "Fecha 8: BELGRANO (CBA.) 🏴‍☠️ c. G. Y ESGRIMA L.P. 🐺": [
+      2,
+      2
+    ],
+    "Fecha 8: RIVER PLATE 🐔 c. BANFIELD 🇳🇬": [
+      1,
+      0
+    ],
+    "Fecha 8: INDEPENDIENTE 👹 c. ROSARIO CTRAL. 🇺🇦": [
+      1,
+      0
+    ],
+    "Fecha 8: PLATENSE 🦑 c. AT. TUCUMÁN 🇬🇹": [
+      0,
+      1
+    ],
+    "Fecha 8: VÉLEZ SARSFIELD 🇮🇹 c. SARMIENTO 🇲🇴": [
+      0,
+      3
+    ],
+    "Fecha 8: INDEPENDIENTE R.(M.) 🧙🏻 c. DEP. RIESTRA ⚡️": [
+      2,
+      2
+    ],
+    "Fecha 8: DEP. MADRYN 🐋 c. HURACÁN 🎈": [
+      0,
+      1
+    ],
+    "Fecha 8: ESTUDIANTES DE L.P. 🦁 c. TALLERES (CBA.) 🇫🇮": [
+      0,
+      3
+    ],
+    "Fecha 8: UNIÓN 🇦🇹 c. INSTITUTO A.C. CBA. 🇵🇱": [
+      0,
+      0
+    ],
+    "Fecha 9: G. Y ESGRIMA L.P. 🐺 c. SAN LORENZO DE A. 🐦‍⬛": [
+      1,
+      1
+    ],
+    "Fecha 9: GODOY CRUZ (MZA.) 🍇 c. BARRACAS CTRAL. 🇮🇩": [
+      1,
+      0
+    ],
+    "Fecha 9: G. Y ESGRIMA (MZA.) 🏁 c. DEF. Y JUSTICIA 🦅": [
+      3,
+      0
+    ],
+    "Fecha 9: TIGRE 🐯 c. CTRAL.CÓRDOBA (S.E.) 🚂": [
+      0,
+      1
+    ],
+    "Fecha 9: ARGENTINOS JRS. 🐞 c. N.O. BOYS 🇹🇹": [
+      0,
+      1
+    ],
+    "Fecha 9: RACING CLUB 🎓 c. LANÚS 🇱🇻": [
+      0,
+      0
+    ],
+    "Fecha 9: RIVER PLATE 🐔 c. UNIÓN 🇦🇹": [
+      1,
+      0
+    ],
+    "Fecha 9: HURACÁN 🎈 c. ESTUDIANTES DE L.P. 🦁": [
+      0,
+      0
+    ],
+    "Fecha 9: DEP. RIESTRA ⚡️ c. DEP. MADRYN 🐋": [
+      3,
+      3
+    ],
+    "Fecha 9: SARMIENTO 🇲🇴 c. INDEPENDIENTE R.(M.) 🧙🏻": [
+      0,
+      0
+    ],
+    "Fecha 9: AT. TUCUMÁN 🇬🇹 c. VÉLEZ SARSFIELD 🇮🇹": [
+      1,
+      0
+    ],
+    "Fecha 9: ROSARIO CTRAL. 🇺🇦 c. PLATENSE 🦑": [
+      1,
+      0
+    ],
+    "Fecha 9: BANFIELD 🇳🇬 c. INDEPENDIENTE 👹": [
+      1,
+      1
+    ],
+    "Fecha 9: INSTITUTO A.C. CBA. 🇵🇱 c. BOCA JRS. 🇸🇪": [
+      0,
+      1
+    ],
+    "Fecha 9: BELGRANO (CBA.) 🏴‍☠️ c. TALLERES (CBA.) 🇫🇮": [
+      1,
+      0
+    ],
+    "Fecha 10: UNIÓN 🇦🇹 c. RACING CLUB 🎓": [
+      0,
+      2
+    ],
+    "Fecha 10: LANÚS 🇱🇻 c. ARGENTINOS JRS. 🐞": [
+      2,
+      0
+    ],
+    "Fecha 10: N.O. BOYS 🇹🇹 c. TIGRE 🐯": [
+      2,
+      0
+    ],
+    "Fecha 10: CTRAL.CÓRDOBA (S.E.) 🚂 c. G. Y ESGRIMA (MZA.) 🏁": [
+      3,
+      0
+    ],
+    "Fecha 10: DEF. Y JUSTICIA 🦅 c. GODOY CRUZ (MZA.) 🍇": [
+      0,
+      0
+    ],
+    "Fecha 10: BARRACAS CTRAL. 🇮🇩 c. G. Y ESGRIMA L.P. 🐺": [
+      0,
+      3
+    ],
+    "Fecha 10: SAN LORENZO DE A. 🐦‍⬛ c. BELGRANO (CBA.) 🏴‍☠️": [
+      0,
+      1
+    ],
+    "Fecha 10: INDEPENDIENTE 👹 c. INSTITUTO A.C. CBA. 🇵🇱": [
+      0,
+      1
+    ],
+    "Fecha 10: PLATENSE 🦑 c. BANFIELD 🇳🇬": [
+      0,
+      1
+    ],
+    "Fecha 10: VÉLEZ SARSFIELD 🇮🇹 c. ROSARIO CTRAL. 🇺🇦": [
+      0,
+      1
+    ],
+    "Fecha 10: INDEPENDIENTE R.(M.) 🧙🏻 c. AT. TUCUMÁN 🇬🇹": [
+      1,
+      0
+    ],
+    "Fecha 10: DEP. MADRYN 🐋 c. SARMIENTO 🇲🇴": [
+      2,
+      2
+    ],
+    "Fecha 10: ESTUDIANTES DE L.P. 🦁 c. DEP. RIESTRA ⚡️": [
+      0,
+      1
+    ],
+    "Fecha 10: TALLERES (CBA.) 🇫🇮 c. HURACÁN 🎈": [
+      2,
+      2
+    ],
+    "Fecha 10: BOCA JRS. 🇸🇪 c. RIVER PLATE 🐔": [
+      1,
+      0
+    ],
+    "Fecha 11: BELGRANO (CBA.) 🏴‍☠️ c. BARRACAS CTRAL. 🇮🇩": [
+      1,
+      0
+    ],
+    "Fecha 11: G. Y ESGRIMA L.P. 🐺 c. DEF. Y JUSTICIA 🦅": [
+      2,
+      0
+    ],
+    "Fecha 11: GODOY CRUZ (MZA.) 🍇 c. CTRAL.CÓRDOBA (S.E.) 🚂": [
+      1,
+      0
+    ],
+    "Fecha 11: G. Y ESGRIMA (MZA.) 🏁 c. N.O. BOYS 🇹🇹": [
+      3,
+      0
+    ],
+    "Fecha 11: TIGRE 🐯 c. LANÚS 🇱🇻": [
+      3,
+      0
+    ],
+    "Fecha 11: ARGENTINOS JRS. 🐞 c. UNIÓN 🇦🇹": [
+      2,
+      2
+    ],
+    "Fecha 11: RACING CLUB 🎓 c. RIVER PLATE 🐔": [
+      2,
+      0
+    ],
+    "Fecha 11: DEP. RIESTRA ⚡️ c. TALLERES (CBA.) 🇫🇮": [
+      1,
+      0
+    ],
+    "Fecha 11: SARMIENTO 🇲🇴 c. ESTUDIANTES DE L.P. 🦁": [
+      2,
+      0
+    ],
+    "Fecha 11: AT. TUCUMÁN 🇬🇹 c. DEP. MADRYN 🐋": [
+      0,
+      0
+    ],
+    "Fecha 11: ROSARIO CTRAL. 🇺🇦 c. INDEPENDIENTE R.(M.) 🧙🏻": [
+      1,
+      0
+    ],
+    "Fecha 11: BANFIELD 🇳🇬 c. VÉLEZ SARSFIELD 🇮🇹": [
+      1,
+      1
+    ],
+    "Fecha 11: INSTITUTO A.C. CBA. 🇵🇱 c. PLATENSE 🦑": [
+      1,
+      0
+    ],
+    "Fecha 11: BOCA JRS. 🇸🇪 c. INDEPENDIENTE 👹": [
+      0,
+      2
+    ],
+    "Fecha 11: SAN LORENZO DE A. 🐦‍⬛ c. HURACÁN 🎈": [
+      1,
+      0
+    ],
+    "Fecha 12: RIVER PLATE 🐔 c. ARGENTINOS JRS. 🐞": [
+      2,
+      0
+    ],
+    "Fecha 12: UNIÓN 🇦🇹 c. TIGRE 🐯": [
+      1,
+      1
+    ],
+    "Fecha 12: LANÚS 🇱🇻 c. G. Y ESGRIMA (MZA.) 🏁": [
+      3,
+      0
+    ],
+    "Fecha 12: N.O. BOYS 🇹🇹 c. GODOY CRUZ (MZA.) 🍇": [
+      1,
+      0
+    ],
+    "Fecha 12: CTRAL.CÓRDOBA (S.E.) 🚂 c. G. Y ESGRIMA L.P. 🐺": [
+      1,
+      0
+    ],
+    "Fecha 12: DEF. Y JUSTICIA 🦅 c. BELGRANO (CBA.) 🏴‍☠️": [
+      2,
+      2
+    ],
+    "Fecha 12: BARRACAS CTRAL. 🇮🇩 c. SAN LORENZO DE A. 🐦‍⬛": [
+      1,
+      0
+    ],
+    "Fecha 12: PLATENSE 🦑 c. BOCA JRS. 🇸🇪": [
+      0,
+      2
+    ],
+    "Fecha 12: VÉLEZ SARSFIELD 🇮🇹 c. INSTITUTO A.C. CBA. 🇵🇱": [
+      0,
+      3
+    ],
+    "Fecha 12: INDEPENDIENTE R.(M.) 🧙🏻 c. BANFIELD 🇳🇬": [
+      0,
+      2
+    ],
+    "Fecha 12: DEP. MADRYN 🐋 c. ROSARIO CTRAL. 🇺🇦": [
+      2,
+      0
+    ],
+    "Fecha 12: ESTUDIANTES DE L.P. 🦁 c. AT. TUCUMÁN 🇬🇹": [
+      0,
+      1
+    ],
+    "Fecha 12: TALLERES (CBA.) 🇫🇮 c. SARMIENTO 🇲🇴": [
+      0,
+      3
+    ],
+    "Fecha 12: HURACÁN 🎈 c. DEP. RIESTRA ⚡️": [
+      0,
+      2
+    ],
+    "Fecha 12: RACING CLUB 🎓 c. INDEPENDIENTE 👹": [
+      2,
+      0
+    ],
+    "Fecha 13: SAN LORENZO DE A. 🐦‍⬛ c. DEF. Y JUSTICIA 🦅": [
+      1,
+      1
+    ],
+    "Fecha 13: BELGRANO (CBA.) 🏴‍☠️ c. CTRAL.CÓRDOBA (S.E.) 🚂": [
+      1,
+      0
+    ],
+    "Fecha 13: G. Y ESGRIMA L.P. 🐺 c. N.O. BOYS 🇹🇹": [
+      1,
+      0
+    ],
+    "Fecha 13: GODOY CRUZ (MZA.) 🍇 c. LANÚS 🇱🇻": [
+      0,
+      3
+    ],
+    "Fecha 13: G. Y ESGRIMA (MZA.) 🏁 c. UNIÓN 🇦🇹": [
+      1,
+      1
+    ],
+    "Fecha 13: TIGRE 🐯 c. RIVER PLATE 🐔": [
+      3,
+      0
+    ],
+    "Fecha 13: ARGENTINOS JRS. 🐞 c. RACING CLUB 🎓": [
+      2,
+      2
+    ],
+    "Fecha 13: SARMIENTO 🇲🇴 c. HURACÁN 🎈": [
+      3,
+      3
+    ],
+    "Fecha 13: AT. TUCUMÁN 🇬🇹 c. TALLERES (CBA.) 🇫🇮": [
+      0,
+      1
+    ],
+    "Fecha 13: ROSARIO CTRAL. 🇺🇦 c. ESTUDIANTES DE L.P. 🦁": [
+      0,
+      1
+    ],
+    "Fecha 13: BANFIELD 🇳🇬 c. DEP. MADRYN 🐋": [
+      2,
+      2
+    ],
+    "Fecha 13: INSTITUTO A.C. CBA. 🇵🇱 c. INDEPENDIENTE R.(M.) 🧙🏻": [
+      1,
+      0
+    ],
+    "Fecha 13: BOCA JRS. 🇸🇪 c. VÉLEZ SARSFIELD 🇮🇹": [
+      0,
+      1
+    ],
+    "Fecha 13: INDEPENDIENTE 👹 c. PLATENSE 🦑": [
+      0,
+      3
+    ],
+    "Fecha 13: BARRACAS CTRAL. 🇮🇩 c. DEP. RIESTRA ⚡️": [
+      1,
+      1
+    ],
+    "Fecha 14: RACING CLUB 🎓 c. TIGRE 🐯": [
+      0,
+      2
+    ],
+    "Fecha 14: RIVER PLATE 🐔 c. G. Y ESGRIMA (MZA.) 🏁": [
+      1,
+      0
+    ],
+    "Fecha 14: UNIÓN 🇦🇹 c. GODOY CRUZ (MZA.) 🍇": [
+      0,
+      3
+    ],
+    "Fecha 14: LANÚS 🇱🇻 c. G. Y ESGRIMA L.P. 🐺": [
+      0,
+      3
+    ],
+    "Fecha 14: N.O. BOYS 🇹🇹 c. BELGRANO (CBA.) 🏴‍☠️": [
+      1,
+      0
+    ],
+    "Fecha 14: CTRAL.CÓRDOBA (S.E.) 🚂 c. SAN LORENZO DE A. 🐦‍⬛": [
+      1,
+      0
+    ],
+    "Fecha 14: DEF. Y JUSTICIA 🦅 c. BARRACAS CTRAL. 🇮🇩": [
+      3,
+      0
+    ],
+    "Fecha 14: VÉLEZ SARSFIELD 🇮🇹 c. INDEPENDIENTE 👹": [
+      1,
+      1
+    ],
+    "Fecha 14: INDEPENDIENTE R.(M.) 🧙🏻 c. BOCA JRS. 🇸🇪": [
+      2,
+      0
+    ],
+    "Fecha 14: DEP. MADRYN 🐋 c. INSTITUTO A.C. CBA. 🇵🇱": [
+      2,
+      0
+    ],
+    "Fecha 14: ESTUDIANTES DE L.P. 🦁 c. BANFIELD 🇳🇬": [
+      2,
+      2
+    ],
+    "Fecha 14: TALLERES (CBA.) 🇫🇮 c. ROSARIO CTRAL. 🇺🇦": [
+      0,
+      0
+    ],
+    "Fecha 14: HURACÁN 🎈 c. AT. TUCUMÁN 🇬🇹": [
+      0,
+      1
+    ],
+    "Fecha 14: DEP. RIESTRA ⚡️ c. SARMIENTO 🇲🇴": [
+      1,
+      0
+    ],
+    "Fecha 14: ARGENTINOS JRS. 🐞 c. PLATENSE 🦑": [
+      2,
+      2
+    ],
+    "Fecha 15: BARRACAS CTRAL. 🇮🇩 c. CTRAL.CÓRDOBA (S.E.) 🚂": [
+      0,
+      2
+    ],
+    "Fecha 15: SAN LORENZO DE A. 🐦‍⬛ c. N.O. BOYS 🇹🇹": [
+      0,
+      2
+    ],
+    "Fecha 15: TALLERES (CBA.) 🇫🇮 c. LANÚS 🇱🇻": [
+      2,
+      0
+    ],
+    "Fecha 15: G. Y ESGRIMA L.P. 🐺 c. UNIÓN 🇦🇹": [
+      3,
+      0
+    ],
+    "Fecha 15: GODOY CRUZ (MZA.) 🍇 c. RIVER PLATE 🐔": [
+      3,
+      3
+    ],
+    "Fecha 15: G. Y ESGRIMA (MZA.) 🏁 c. RACING CLUB 🎓": [
+      0,
+      1
+    ],
+    "Fecha 15: TIGRE 🐯 c. ARGENTINOS JRS. 🐞": [
+      2,
+      0
+    ],
+    "Fecha 15: AT. TUCUMÁN 🇬🇹 c. DEP. RIESTRA ⚡️": [
+      1,
+      1
+    ],
+    "Fecha 15: ROSARIO CTRAL. 🇺🇦 c. HURACÁN 🎈": [
+      0,
+      0
+    ],
+    "Fecha 15: BANFIELD 🇳🇬 c. BELGRANO (CBA.) 🏴‍☠️": [
+      2,
+      0
+    ],
+    "Fecha 15: INSTITUTO A.C. CBA. 🇵🇱 c. ESTUDIANTES DE L.P. 🦁": [
+      0,
+      1
+    ],
+    "Fecha 15: BOCA JRS. 🇸🇪 c. DEP. MADRYN 🐋": [
+      2,
+      0
+    ],
+    "Fecha 15: INDEPENDIENTE 👹 c. INDEPENDIENTE R.(M.) 🧙🏻": [
+      0,
+      2
+    ],
+    "Fecha 15: PLATENSE 🦑 c. VÉLEZ SARSFIELD 🇮🇹": [
+      0,
+      1
+    ],
+    "Fecha 15: DEF. Y JUSTICIA 🦅 c. SARMIENTO 🇲🇴": [
+      0,
+      3
+    ]
+  },
+  "clausura": {
+    "Fecha 1: INDEPENDIENTE R.(M.) 🧙🏻 c. ARGENTINOS JRS. 🐞": [
+      3,
+      0
+    ],
+    "Fecha 1: DEP. MADRYN 🐋 c. RACING CLUB 🎓": [
+      0,
+      3
+    ],
+    "Fecha 1: ESTUDIANTES DE L.P. 🦁 c. RIVER PLATE 🐔": [
+      0,
+      1
+    ],
+    "Fecha 1: TALLERES (CBA.) 🇫🇮 c. UNIÓN 🇦🇹": [
+      3,
+      3
+    ],
+    "Fecha 1: HURACÁN 🎈 c. LANÚS 🇱🇻": [
+      1,
+      0
+    ],
+    "Fecha 1: DEP. RIESTRA ⚡️ c. N.O. BOYS 🇹🇹": [
+      1,
+      0
+    ],
+    "Fecha 1: SARMIENTO 🇲🇴 c. CTRAL.CÓRDOBA (S.E.) 🚂": [
+      0,
+      0
+    ],
+    "Fecha 1: PLATENSE 🦑 c. G. Y ESGRIMA (MZA.) 🏁": [
+      3,
+      0
+    ],
+    "Fecha 1: INDEPENDIENTE 👹 c. GODOY CRUZ (MZA.) 🍇": [
+      3,
+      0
+    ],
+    "Fecha 1: BOCA JRS. 🇸🇪 c. G. Y ESGRIMA L.P. 🐺": [
+      1,
+      1
+    ],
+    "Fecha 1: INSTITUTO A.C. CBA. 🇵🇱 c. BELGRANO (CBA.) 🏴‍☠️": [
+      2,
+      0
+    ],
+    "Fecha 1: BANFIELD 🇳🇬 c. SAN LORENZO DE A. 🐦‍⬛": [
+      2,
+      2
+    ],
+    "Fecha 1: ROSARIO CTRAL. 🇺🇦 c. BARRACAS CTRAL. 🇮🇩": [
+      0,
+      1
+    ],
+    "Fecha 1: AT. TUCUMÁN 🇬🇹 c. DEF. Y JUSTICIA 🦅": [
+      0,
+      1
+    ],
+    "Fecha 1: VÉLEZ SARSFIELD 🇮🇹 c. TIGRE 🐯": [
+      0,
+      1
+    ],
+    "Fecha 2: N.O. BOYS 🇹🇹 c. SARMIENTO 🇲🇴": [
+      0,
+      1
+    ],
+    "Fecha 2: LANÚS 🇱🇻 c. DEP. RIESTRA ⚡️": [
+      1,
+      1
+    ],
+    "Fecha 2: UNIÓN 🇦🇹 c. HURACÁN 🎈": [
+      2,
+      0
+    ],
+    "Fecha 2: RIVER PLATE 🐔 c. TALLERES (CBA.) 🇫🇮": [
+      1,
+      0
+    ],
+    "Fecha 2: RACING CLUB 🎓 c. ESTUDIANTES DE L.P. 🦁": [
+      0,
+      2
+    ],
+    "Fecha 2: ARGENTINOS JRS. 🐞 c. DEP. MADRYN 🐋": [
+      0,
+      1
+    ],
+    "Fecha 2: TIGRE 🐯 c. INDEPENDIENTE R.(M.) 🧙🏻": [
+      2,
+      2
+    ],
+    "Fecha 2: DEF. Y JUSTICIA 🦅 c. ROSARIO CTRAL. 🇺🇦": [
+      3,
+      0
+    ],
+    "Fecha 2: BARRACAS CTRAL. 🇮🇩 c. BANFIELD 🇳🇬": [
+      2,
+      0
+    ],
+    "Fecha 2: SAN LORENZO DE A. 🐦‍⬛ c. INSTITUTO A.C. CBA. 🇵🇱": [
+      0,
+      3
+    ],
+    "Fecha 2: BELGRANO (CBA.) 🏴‍☠️ c. BOCA JRS. 🇸🇪": [
+      1,
+      1
+    ],
+    "Fecha 2: G. Y ESGRIMA L.P. 🐺 c. INDEPENDIENTE 👹": [
+      3,
+      3
+    ],
+    "Fecha 2: GODOY CRUZ (MZA.) 🍇 c. PLATENSE 🦑": [
+      1,
+      0
+    ],
+    "Fecha 2: G. Y ESGRIMA (MZA.) 🏁 c. VÉLEZ SARSFIELD 🇮🇹": [
+      0,
+      1
+    ],
+    "Fecha 2: CTRAL.CÓRDOBA (S.E.) 🚂 c. AT. TUCUMÁN 🇬🇹": [
+      0,
+      1
+    ],
+    "Fecha 3: DEP. MADRYN 🐋 c. TIGRE 🐯": [
+      0,
+      2
+    ],
+    "Fecha 3: ESTUDIANTES DE L.P. 🦁 c. ARGENTINOS JRS. 🐞": [
+      0,
+      2
+    ],
+    "Fecha 3: TALLERES (CBA.) 🇫🇮 c. RACING CLUB 🎓": [
+      1,
+      0
+    ],
+    "Fecha 3: HURACÁN 🎈 c. BOCA JRS. 🇸🇪": [
+      2,
+      2
+    ],
+    "Fecha 3: DEP. RIESTRA ⚡️ c. UNIÓN 🇦🇹": [
+      3,
+      0
+    ],
+    "Fecha 3: SARMIENTO 🇲🇴 c. LANÚS 🇱🇻": [
+      3,
+      3
+    ],
+    "Fecha 3: AT. TUCUMÁN 🇬🇹 c. N.O. BOYS 🇹🇹": [
+      0,
+      3
+    ],
+    "Fecha 3: VÉLEZ SARSFIELD 🇮🇹 c. GODOY CRUZ (MZA.) 🍇": [
+      3,
+      3
+    ],
+    "Fecha 3: PLATENSE 🦑 c. G. Y ESGRIMA L.P. 🐺": [
+      1,
+      0
+    ],
+    "Fecha 3: INDEPENDIENTE 👹 c. BELGRANO (CBA.) 🏴‍☠️": [
+      0,
+      1
+    ],
+    "Fecha 3: RIVER PLATE 🐔 c. SAN LORENZO DE A. 🐦‍⬛": [
+      0,
+      1
+    ],
+    "Fecha 3: INSTITUTO A.C. CBA. 🇵🇱 c. BARRACAS CTRAL. 🇮🇩": [
+      3,
+      3
+    ],
+    "Fecha 3: BANFIELD 🇳🇬 c. DEF. Y JUSTICIA 🦅": [
+      1,
+      1
+    ],
+    "Fecha 3: CTRAL.CÓRDOBA (S.E.) 🚂 c. ROSARIO CTRAL. 🇺🇦": [
+      1,
+      1
+    ],
+    "Fecha 3: INDEPENDIENTE R.(M.) 🧙🏻 c. G. Y ESGRIMA (MZA.) 🏁": [
+      1,
+      1
+    ],
+    "Fecha 4: LANÚS 🇱🇻 c. AT. TUCUMÁN 🇬🇹": [
+      0,
+      2
+    ],
+    "Fecha 4: UNIÓN 🇦🇹 c. SARMIENTO 🇲🇴": [
+      2,
+      0
+    ],
+    "Fecha 4: BOCA JRS. 🇸🇪 c. DEP. RIESTRA ⚡️": [
+      2,
+      2
+    ],
+    "Fecha 4: RACING CLUB 🎓 c. HURACÁN 🎈": [
+      2,
+      2
+    ],
+    "Fecha 4: ARGENTINOS JRS. 🐞 c. TALLERES (CBA.) 🇫🇮": [
+      0,
+      3
+    ],
+    "Fecha 4: TIGRE 🐯 c. ESTUDIANTES DE L.P. 🦁": [
+      0,
+      2
+    ],
+    "Fecha 4: G. Y ESGRIMA (MZA.) 🏁 c. DEP. MADRYN 🐋": [
+      1,
+      0
+    ],
+    "Fecha 4: CTRAL.CÓRDOBA (S.E.) 🚂 c. BANFIELD 🇳🇬": [
+      3,
+      3
+    ],
+    "Fecha 4: DEF. Y JUSTICIA 🦅 c. INSTITUTO A.C. CBA. 🇵🇱": [
+      1,
+      0
+    ],
+    "Fecha 4: BARRACAS CTRAL. 🇮🇩 c. RIVER PLATE 🐔": [
+      0,
+      3
+    ],
+    "Fecha 4: SAN LORENZO DE A. 🐦‍⬛ c. INDEPENDIENTE 👹": [
+      2,
+      2
+    ],
+    "Fecha 4: BELGRANO (CBA.) 🏴‍☠️ c. PLATENSE 🦑": [
+      3,
+      0
+    ],
+    "Fecha 4: G. Y ESGRIMA L.P. 🐺 c. VÉLEZ SARSFIELD 🇮🇹": [
+      0,
+      3
+    ],
+    "Fecha 4: GODOY CRUZ (MZA.) 🍇 c. INDEPENDIENTE R.(M.) 🧙🏻": [
+      1,
+      0
+    ],
+    "Fecha 4: ROSARIO CTRAL. 🇺🇦 c. N.O. BOYS 🇹🇹": [
+      0,
+      0
+    ],
+    "Fecha 5: ESTUDIANTES DE L.P. 🦁 c. G. Y ESGRIMA (MZA.) 🏁": [
+      0,
+      0
+    ],
+    "Fecha 5: TALLERES (CBA.) 🇫🇮 c. TIGRE 🐯": [
+      3,
+      3
+    ],
+    "Fecha 5: HURACÁN 🎈 c. ARGENTINOS JRS. 🐞": [
+      2,
+      2
+    ],
+    "Fecha 5: DEP. RIESTRA ⚡️ c. RACING CLUB 🎓": [
+      1,
+      1
+    ],
+    "Fecha 5: SARMIENTO 🇲🇴 c. RIVER PLATE 🐔": [
+      0,
+      1
+    ],
+    "Fecha 5: AT. TUCUMÁN 🇬🇹 c. UNIÓN 🇦🇹": [
+      0,
+      0
+    ],
+    "Fecha 5: LANÚS 🇱🇻 c. ROSARIO CTRAL. 🇺🇦": [
+      0,
+      3
+    ],
+    "Fecha 5: INDEPENDIENTE R.(M.) 🧙🏻 c. G. Y ESGRIMA L.P. 🐺": [
+      0,
+      0
+    ],
+    "Fecha 5: VÉLEZ SARSFIELD 🇮🇹 c. BELGRANO (CBA.) 🏴‍☠️": [
+      2,
+      0
+    ],
+    "Fecha 5: PLATENSE 🦑 c. SAN LORENZO DE A. 🐦‍⬛": [
+      2,
+      2
+    ],
+    "Fecha 5: INDEPENDIENTE 👹 c. BARRACAS CTRAL. 🇮🇩": [
+      1,
+      0
+    ],
+    "Fecha 5: BOCA JRS. 🇸🇪 c. DEF. Y JUSTICIA 🦅": [
+      0,
+      3
+    ],
+    "Fecha 5: INSTITUTO A.C. CBA. 🇵🇱 c. CTRAL.CÓRDOBA (S.E.) 🚂": [
+      0,
+      3
+    ],
+    "Fecha 5: N.O. BOYS 🇹🇹 c. BANFIELD 🇳🇬": [
+      0,
+      2
+    ],
+    "Fecha 5: DEP. MADRYN 🐋 c. GODOY CRUZ (MZA.) 🍇": [
+      3,
+      0
+    ],
+    "Fecha 6: UNIÓN 🇦🇹 c. ROSARIO CTRAL. 🇺🇦": [
+      1,
+      0
+    ],
+    "Fecha 6: RIVER PLATE 🐔 c. AT. TUCUMÁN 🇬🇹": [
+      0,
+      1
+    ],
+    "Fecha 6: RACING CLUB 🎓 c. SARMIENTO 🇲🇴": [
+      2,
+      0
+    ],
+    "Fecha 6: ARGENTINOS JRS. 🐞 c. DEP. RIESTRA ⚡️": [
+      3,
+      0
+    ],
+    "Fecha 6: TIGRE 🐯 c. HURACÁN 🎈": [
+      0,
+      1
+    ],
+    "Fecha 6: G. Y ESGRIMA (MZA.) 🏁 c. TALLERES (CBA.) 🇫🇮": [
+      1,
+      0
+    ],
+    "Fecha 6: GODOY CRUZ (MZA.) 🍇 c. ESTUDIANTES DE L.P. 🦁": [
+      0,
+      0
+    ],
+    "Fecha 6: N.O. BOYS 🇹🇹 c. INSTITUTO A.C. CBA. 🇵🇱": [
+      1,
+      0
+    ],
+    "Fecha 6: CTRAL.CÓRDOBA (S.E.) 🚂 c. BOCA JRS. 🇸🇪": [
+      2,
+      0
+    ],
+    "Fecha 6: DEF. Y JUSTICIA 🦅 c. INDEPENDIENTE 👹": [
+      1,
+      0
+    ],
+    "Fecha 6: BARRACAS CTRAL. 🇮🇩 c. PLATENSE 🦑": [
+      3,
+      3
+    ],
+    "Fecha 6: SAN LORENZO DE A. 🐦‍⬛ c. VÉLEZ SARSFIELD 🇮🇹": [
+      0,
+      2
+    ],
+    "Fecha 6: BELGRANO (CBA.) 🏴‍☠️ c. INDEPENDIENTE R.(M.) 🧙🏻": [
+      0,
+      0
+    ],
+    "Fecha 6: G. Y ESGRIMA L.P. 🐺 c. DEP. MADRYN 🐋": [
+      0,
+      1
+    ],
+    "Fecha 6: BANFIELD 🇳🇬 c. LANÚS 🇱🇻": [
+      3,
+      3
+    ],
+    "Fecha 7: TALLERES (CBA.) 🇫🇮 c. GODOY CRUZ (MZA.) 🍇": [
+      2,
+      0
+    ],
+    "Fecha 7: HURACÁN 🎈 c. G. Y ESGRIMA (MZA.) 🏁": [
+      1,
+      0
+    ],
+    "Fecha 7: DEP. RIESTRA ⚡️ c. TIGRE 🐯": [
+      0,
+      1
+    ],
+    "Fecha 7: SARMIENTO 🇲🇴 c. ARGENTINOS JRS. 🐞": [
+      0,
+      1
+    ],
+    "Fecha 7: AT. TUCUMÁN 🇬🇹 c. RACING CLUB 🎓": [
+      0,
+      0
+    ],
+    "Fecha 7: ROSARIO CTRAL. 🇺🇦 c. BOCA JRS. 🇸🇪": [
+      2,
+      2
+    ],
+    "Fecha 7: BANFIELD 🇳🇬 c. UNIÓN 🇦🇹": [
+      1,
+      0
+    ],
+    "Fecha 7: DEP. MADRYN 🐋 c. BELGRANO (CBA.) 🏴‍☠️": [
+      2,
+      0
+    ],
+    "Fecha 7: INDEPENDIENTE R.(M.) 🧙🏻 c. SAN LORENZO DE A. 🐦‍⬛": [
+      0,
+      1
+    ],
+    "Fecha 7: VÉLEZ SARSFIELD 🇮🇹 c. BARRACAS CTRAL. 🇮🇩": [
+      0,
+      2
+    ],
+    "Fecha 7: PLATENSE 🦑 c. DEF. Y JUSTICIA 🦅": [
+      2,
+      2
+    ],
+    "Fecha 7: INDEPENDIENTE 👹 c. CTRAL.CÓRDOBA (S.E.) 🚂": [
+      0,
+      3
+    ],
+    "Fecha 7: RIVER PLATE 🐔 c. N.O. BOYS 🇹🇹": [
+      1,
+      0
+    ],
+    "Fecha 7: INSTITUTO A.C. CBA. 🇵🇱 c. LANÚS 🇱🇻": [
+      1,
+      1
+    ],
+    "Fecha 7: ESTUDIANTES DE L.P. 🦁 c. G. Y ESGRIMA L.P. 🐺": [
+      0,
+      1
+    ],
+    "Fecha 8: BOCA JRS. 🇸🇪 c. BANFIELD 🇳🇬": [
+      0,
+      0
+    ],
+    "Fecha 8: RACING CLUB 🎓 c. ROSARIO CTRAL. 🇺🇦": [
+      0,
+      3
+    ],
+    "Fecha 8: ARGENTINOS JRS. 🐞 c. AT. TUCUMÁN 🇬🇹": [
+      0,
+      1
+    ],
+    "Fecha 8: TIGRE 🐯 c. SARMIENTO 🇲🇴": [
+      3,
+      3
+    ],
+    "Fecha 8: G. Y ESGRIMA (MZA.) 🏁 c. DEP. RIESTRA ⚡️": [
+      0,
+      1
+    ],
+    "Fecha 8: GODOY CRUZ (MZA.) 🍇 c. HURACÁN 🎈": [
+      0,
+      1
+    ],
+    "Fecha 8: G. Y ESGRIMA L.P. 🐺 c. TALLERES (CBA.) 🇫🇮": [
+      2,
+      0
+    ],
+    "Fecha 8: LANÚS 🇱🇻 c. RIVER PLATE 🐔": [
+      0,
+      1
+    ],
+    "Fecha 8: N.O. BOYS 🇹🇹 c. INDEPENDIENTE 👹": [
+      1,
+      0
+    ],
+    "Fecha 8: CTRAL.CÓRDOBA (S.E.) 🚂 c. PLATENSE 🦑": [
+      0,
+      2
+    ],
+    "Fecha 8: DEF. Y JUSTICIA 🦅 c. VÉLEZ SARSFIELD 🇮🇹": [
+      0,
+      3
+    ],
+    "Fecha 8: BARRACAS CTRAL. 🇮🇩 c. INDEPENDIENTE R.(M.) 🧙🏻": [
+      0,
+      1
+    ],
+    "Fecha 8: SAN LORENZO DE A. 🐦‍⬛ c. DEP. MADRYN 🐋": [
+      3,
+      0
+    ],
+    "Fecha 8: BELGRANO (CBA.) 🏴‍☠️ c. ESTUDIANTES DE L.P. 🦁": [
+      1,
+      0
+    ],
+    "Fecha 8: INSTITUTO A.C. CBA. 🇵🇱 c. UNIÓN 🇦🇹": [
+      2,
+      2
+    ],
+    "Fecha 9: HURACÁN 🎈 c. G. Y ESGRIMA L.P. 🐺": [
+      0,
+      0
+    ],
+    "Fecha 9: DEP. RIESTRA ⚡️ c. GODOY CRUZ (MZA.) 🍇": [
+      0,
+      0
+    ],
+    "Fecha 9: SARMIENTO 🇲🇴 c. G. Y ESGRIMA (MZA.) 🏁": [
+      0,
+      1
+    ],
+    "Fecha 9: AT. TUCUMÁN 🇬🇹 c. TIGRE 🐯": [
+      0,
+      1
+    ],
+    "Fecha 9: ROSARIO CTRAL. 🇺🇦 c. ARGENTINOS JRS. 🐞": [
+      0,
+      1
+    ],
+    "Fecha 9: BANFIELD 🇳🇬 c. RACING CLUB 🎓": [
+      1,
+      1
+    ],
+    "Fecha 9: RIVER PLATE 🐔 c. INSTITUTO A.C. CBA. 🇵🇱": [
+      3,
+      0
+    ],
+    "Fecha 9: ESTUDIANTES DE L.P. 🦁 c. SAN LORENZO DE A. 🐦‍⬛": [
+      1,
+      1
+    ],
+    "Fecha 9: DEP. MADRYN 🐋 c. BARRACAS CTRAL. 🇮🇩": [
+      0,
+      3
+    ],
+    "Fecha 9: INDEPENDIENTE R.(M.) 🧙🏻 c. DEF. Y JUSTICIA 🦅": [
+      0,
+      2
+    ],
+    "Fecha 9: VÉLEZ SARSFIELD 🇮🇹 c. CTRAL.CÓRDOBA (S.E.) 🚂": [
+      0,
+      3
+    ],
+    "Fecha 9: PLATENSE 🦑 c. N.O. BOYS 🇹🇹": [
+      0,
+      1
+    ],
+    "Fecha 9: INDEPENDIENTE 👹 c. LANÚS 🇱🇻": [
+      2,
+      2
+    ],
+    "Fecha 9: UNIÓN 🇦🇹 c. BOCA JRS. 🇸🇪": [
+      3,
+      0
+    ],
+    "Fecha 9: TALLERES (CBA.) 🇫🇮 c. BELGRANO (CBA.) 🏴‍☠️": [
+      2,
+      2
+    ],
+    "Fecha 10: RACING CLUB 🎓 c. INSTITUTO A.C. CBA. 🇵🇱": [
+      2,
+      2
+    ],
+    "Fecha 10: ARGENTINOS JRS. 🐞 c. BANFIELD 🇳🇬": [
+      0,
+      2
+    ],
+    "Fecha 10: TIGRE 🐯 c. ROSARIO CTRAL. 🇺🇦": [
+      0,
+      2
+    ],
+    "Fecha 10: G. Y ESGRIMA (MZA.) 🏁 c. AT. TUCUMÁN 🇬🇹": [
+      0,
+      2
+    ],
+    "Fecha 10: GODOY CRUZ (MZA.) 🍇 c. SARMIENTO 🇲🇴": [
+      0,
+      2
+    ],
+    "Fecha 10: G. Y ESGRIMA L.P. 🐺 c. DEP. RIESTRA ⚡️": [
+      0,
+      0
+    ],
+    "Fecha 10: BELGRANO (CBA.) 🏴‍☠️ c. HURACÁN 🎈": [
+      2,
+      2
+    ],
+    "Fecha 10: UNIÓN 🇦🇹 c. INDEPENDIENTE 👹": [
+      3,
+      0
+    ],
+    "Fecha 10: LANÚS 🇱🇻 c. PLATENSE 🦑": [
+      2,
+      2
+    ],
+    "Fecha 10: N.O. BOYS 🇹🇹 c. VÉLEZ SARSFIELD 🇮🇹": [
+      2,
+      2
+    ],
+    "Fecha 10: CTRAL.CÓRDOBA (S.E.) 🚂 c. INDEPENDIENTE R.(M.) 🧙🏻": [
+      0,
+      1
+    ],
+    "Fecha 10: DEF. Y JUSTICIA 🦅 c. DEP. MADRYN 🐋": [
+      1,
+      1
+    ],
+    "Fecha 10: BARRACAS CTRAL. 🇮🇩 c. ESTUDIANTES DE L.P. 🦁": [
+      2,
+      2
+    ],
+    "Fecha 10: SAN LORENZO DE A. 🐦‍⬛ c. TALLERES (CBA.) 🇫🇮": [
+      0,
+      1
+    ],
+    "Fecha 10: RIVER PLATE 🐔 c. BOCA JRS. 🇸🇪": [
+      0,
+      1
+    ],
+    "Fecha 11: DEP. RIESTRA ⚡️ c. BELGRANO (CBA.) 🏴‍☠️": [
+      0,
+      0
+    ],
+    "Fecha 11: SARMIENTO 🇲🇴 c. G. Y ESGRIMA L.P. 🐺": [
+      2,
+      2
+    ],
+    "Fecha 11: AT. TUCUMÁN 🇬🇹 c. GODOY CRUZ (MZA.) 🍇": [
+      0,
+      3
+    ],
+    "Fecha 11: ROSARIO CTRAL. 🇺🇦 c. G. Y ESGRIMA (MZA.) 🏁": [
+      0,
+      1
+    ],
+    "Fecha 11: BANFIELD 🇳🇬 c. TIGRE 🐯": [
+      1,
+      0
+    ],
+    "Fecha 11: INSTITUTO A.C. CBA. 🇵🇱 c. ARGENTINOS JRS. 🐞": [
+      3,
+      3
+    ],
+    "Fecha 11: BOCA JRS. 🇸🇪 c. RACING CLUB 🎓": [
+      0,
+      0
+    ],
+    "Fecha 11: TALLERES (CBA.) 🇫🇮 c. BARRACAS CTRAL. 🇮🇩": [
+      2,
+      2
+    ],
+    "Fecha 11: ESTUDIANTES DE L.P. 🦁 c. DEF. Y JUSTICIA 🦅": [
+      1,
+      0
+    ],
+    "Fecha 11: DEP. MADRYN 🐋 c. CTRAL.CÓRDOBA (S.E.) 🚂": [
+      1,
+      1
+    ],
+    "Fecha 11: INDEPENDIENTE R.(M.) 🧙🏻 c. N.O. BOYS 🇹🇹": [
+      0,
+      2
+    ],
+    "Fecha 11: VÉLEZ SARSFIELD 🇮🇹 c. LANÚS 🇱🇻": [
+      0,
+      1
+    ],
+    "Fecha 11: PLATENSE 🦑 c. UNIÓN 🇦🇹": [
+      0,
+      0
+    ],
+    "Fecha 11: INDEPENDIENTE 👹 c. RIVER PLATE 🐔": [
+      0,
+      0
+    ],
+    "Fecha 11: HURACÁN 🎈 c. SAN LORENZO DE A. 🐦‍⬛": [
+      2,
+      2
+    ],
+    "Fecha 12: ARGENTINOS JRS. 🐞 c. BOCA JRS. 🇸🇪": [
+      1,
+      0
+    ],
+    "Fecha 12: TIGRE 🐯 c. INSTITUTO A.C. CBA. 🇵🇱": [
+      1,
+      0
+    ],
+    "Fecha 12: G. Y ESGRIMA (MZA.) 🏁 c. BANFIELD 🇳🇬": [
+      3,
+      3
+    ],
+    "Fecha 12: GODOY CRUZ (MZA.) 🍇 c. ROSARIO CTRAL. 🇺🇦": [
+      3,
+      0
+    ],
+    "Fecha 12: G. Y ESGRIMA L.P. 🐺 c. AT. TUCUMÁN 🇬🇹": [
+      1,
+      0
+    ],
+    "Fecha 12: BELGRANO (CBA.) 🏴‍☠️ c. SARMIENTO 🇲🇴": [
+      1,
+      1
+    ],
+    "Fecha 12: SAN LORENZO DE A. 🐦‍⬛ c. DEP. RIESTRA ⚡️": [
+      2,
+      2
+    ],
+    "Fecha 12: RIVER PLATE 🐔 c. PLATENSE 🦑": [
+      2,
+      0
+    ],
+    "Fecha 12: UNIÓN 🇦🇹 c. VÉLEZ SARSFIELD 🇮🇹": [
+      3,
+      0
+    ],
+    "Fecha 12: LANÚS 🇱🇻 c. INDEPENDIENTE R.(M.) 🧙🏻": [
+      2,
+      2
+    ],
+    "Fecha 12: N.O. BOYS 🇹🇹 c. DEP. MADRYN 🐋": [
+      3,
+      3
+    ],
+    "Fecha 12: CTRAL.CÓRDOBA (S.E.) 🚂 c. ESTUDIANTES DE L.P. 🦁": [
+      0,
+      2
+    ],
+    "Fecha 12: DEF. Y JUSTICIA 🦅 c. TALLERES (CBA.) 🇫🇮": [
+      0,
+      1
+    ],
+    "Fecha 12: BARRACAS CTRAL. 🇮🇩 c. HURACÁN 🎈": [
+      0,
+      1
+    ],
+    "Fecha 12: INDEPENDIENTE 👹 c. RACING CLUB 🎓": [
+      2,
+      0
+    ],
+    "Fecha 13: SARMIENTO 🇲🇴 c. SAN LORENZO DE A. 🐦‍⬛": [
+      0,
+      1
+    ],
+    "Fecha 13: AT. TUCUMÁN 🇬🇹 c. BELGRANO (CBA.) 🏴‍☠️": [
+      1,
+      1
+    ],
+    "Fecha 13: ROSARIO CTRAL. 🇺🇦 c. G. Y ESGRIMA L.P. 🐺": [
+      3,
+      3
+    ],
+    "Fecha 13: BANFIELD 🇳🇬 c. GODOY CRUZ (MZA.) 🍇": [
+      2,
+      0
+    ],
+    "Fecha 13: INSTITUTO A.C. CBA. 🇵🇱 c. G. Y ESGRIMA (MZA.) 🏁": [
+      1,
+      0
+    ],
+    "Fecha 13: BOCA JRS. 🇸🇪 c. TIGRE 🐯": [
+      0,
+      1
+    ],
+    "Fecha 13: ARGENTINOS JRS. 🐞 c. INDEPENDIENTE 👹": [
+      1,
+      0
+    ],
+    "Fecha 13: HURACÁN 🎈 c. DEF. Y JUSTICIA 🦅": [
+      0,
+      1
+    ],
+    "Fecha 13: TALLERES (CBA.) 🇫🇮 c. CTRAL.CÓRDOBA (S.E.) 🚂": [
+      2,
+      2
+    ],
+    "Fecha 13: ESTUDIANTES DE L.P. 🦁 c. N.O. BOYS 🇹🇹": [
+      1,
+      0
+    ],
+    "Fecha 13: DEP. MADRYN 🐋 c. LANÚS 🇱🇻": [
+      3,
+      0
+    ],
+    "Fecha 13: INDEPENDIENTE R.(M.) 🧙🏻 c. UNIÓN 🇦🇹": [
+      1,
+      0
+    ],
+    "Fecha 13: VÉLEZ SARSFIELD 🇮🇹 c. RIVER PLATE 🐔": [
+      1,
+      0
+    ],
+    "Fecha 13: RACING CLUB 🎓 c. PLATENSE 🦑": [
+      2,
+      0
+    ],
+    "Fecha 13: DEP. RIESTRA ⚡️ c. BARRACAS CTRAL. 🇮🇩": [
+      1,
+      1
+    ],
+    "Fecha 14: TIGRE 🐯 c. INDEPENDIENTE 👹": [
+      3,
+      3
+    ],
+    "Fecha 14: G. Y ESGRIMA (MZA.) 🏁 c. BOCA JRS. 🇸🇪": [
+      0,
+      0
+    ],
+    "Fecha 14: GODOY CRUZ (MZA.) 🍇 c. INSTITUTO A.C. CBA. 🇵🇱": [
+      0,
+      1
+    ],
+    "Fecha 14: G. Y ESGRIMA L.P. 🐺 c. BANFIELD 🇳🇬": [
+      0,
+      1
+    ],
+    "Fecha 14: BELGRANO (CBA.) 🏴‍☠️ c. ROSARIO CTRAL. 🇺🇦": [
+      0,
+      0
+    ],
+    "Fecha 14: SAN LORENZO DE A. 🐦‍⬛ c. AT. TUCUMÁN 🇬🇹": [
+      2,
+      2
+    ],
+    "Fecha 14: BARRACAS CTRAL. 🇮🇩 c. SARMIENTO 🇲🇴": [
+      0,
+      1
+    ],
+    "Fecha 14: RACING CLUB 🎓 c. VÉLEZ SARSFIELD 🇮🇹": [
+      1,
+      0
+    ],
+    "Fecha 14: RIVER PLATE 🐔 c. INDEPENDIENTE R.(M.) 🧙🏻": [
+      0,
+      3
+    ],
+    "Fecha 14: UNIÓN 🇦🇹 c. DEP. MADRYN 🐋": [
+      0,
+      1
+    ],
+    "Fecha 14: LANÚS 🇱🇻 c. ESTUDIANTES DE L.P. 🦁": [
+      0,
+      3
+    ],
+    "Fecha 14: N.O. BOYS 🇹🇹 c. TALLERES (CBA.) 🇫🇮": [
+      0,
+      1
+    ],
+    "Fecha 14: CTRAL.CÓRDOBA (S.E.) 🚂 c. HURACÁN 🎈": [
+      0,
+      0
+    ],
+    "Fecha 14: DEF. Y JUSTICIA 🦅 c. DEP. RIESTRA ⚡️": [
+      0,
+      3
+    ],
+    "Fecha 14: PLATENSE 🦑 c. ARGENTINOS JRS. 🐞": [
+      1,
+      1
+    ],
+    "Fecha 15: AT. TUCUMÁN 🇬🇹 c. BARRACAS CTRAL. 🇮🇩": [
+      2,
+      0
+    ],
+    "Fecha 15: ROSARIO CTRAL. 🇺🇦 c. SAN LORENZO DE A. 🐦‍⬛": [
+      0,
+      0
+    ],
+    "Fecha 15: BANFIELD 🇳🇬 c. TALLERES (CBA.) 🇫🇮": [
+      3,
+      0
+    ],
+    "Fecha 15: INSTITUTO A.C. CBA. 🇵🇱 c. G. Y ESGRIMA L.P. 🐺": [
+      0,
+      1
+    ],
+    "Fecha 15: BOCA JRS. 🇸🇪 c. GODOY CRUZ (MZA.) 🍇": [
+      2,
+      0
+    ],
+    "Fecha 15: INDEPENDIENTE 👹 c. G. Y ESGRIMA (MZA.) 🏁": [
+      3,
+      0
+    ],
+    "Fecha 15: PLATENSE 🦑 c. TIGRE 🐯": [
+      1,
+      0
+    ],
+    "Fecha 15: DEP. RIESTRA ⚡️ c. CTRAL.CÓRDOBA (S.E.) 🚂": [
+      1,
+      1
+    ],
+    "Fecha 15: HURACÁN 🎈 c. N.O. BOYS 🇹🇹": [
+      0,
+      2
+    ],
+    "Fecha 15: BELGRANO (CBA.) 🏴‍☠️ c. LANÚS 🇱🇻": [
+      3,
+      3
+    ],
+    "Fecha 15: ESTUDIANTES DE L.P. 🦁 c. UNIÓN 🇦🇹": [
+      3,
+      3
+    ],
+    "Fecha 15: DEP. MADRYN 🐋 c. RIVER PLATE 🐔": [
+      0,
+      3
+    ],
+    "Fecha 15: INDEPENDIENTE R.(M.) 🧙🏻 c. RACING CLUB 🎓": [
+      0,
+      1
+    ],
+    "Fecha 15: VÉLEZ SARSFIELD 🇮🇹 c. ARGENTINOS JRS. 🐞": [
+      0,
+      1
+    ],
+    "Fecha 15: DEF. Y JUSTICIA 🦅 c. SARMIENTO 🇲🇴": [
+      2,
+      0
+    ]
+  }
+}
